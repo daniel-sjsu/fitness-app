@@ -111,6 +111,27 @@ Open the local URL displayed in the terminal.
 | `npm run typecheck`    | Run TypeScript validation                             |
 | `npm run format`       | Automatically format project files                    |
 | `npm run format:check` | Check formatting without modifying files              |
+| `npm test`             | Run unit and component tests                          |
+| `npm run test:watch`   | Run tests in watch mode                               |
+| `npm run test:e2e`     | Build and run end-to-end browser tests                |
+| `npm run test:e2e:ui`  | Open the interactive Playwright test interface        |
+
+### Testing Strategy
+
+The project follows a pragmatic, risk-based testing strategy.
+
+- Vitest for business logic, calculations, and data processing.
+- React Testing Library for important component interactions.
+- Playwright for critical workflows and browser compatibility.
+- Manual testing for visual quality, usability, and physical devices.
+
+Testing prioritizes data integrity, persistence, backup and restoration,
+workout recovery, and calculation accuracy.
+
+Install Playwright browser binaries before running end-to-end tests
+on a newly configured development environment:
+
+    npx playwright install chromium firefox webkit
 
 ### Code Quality
 
