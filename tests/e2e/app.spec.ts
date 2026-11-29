@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test'
 
 test('displays the application homepage', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('./')
 
   await expect(page).toHaveTitle('Fitness App')
 
