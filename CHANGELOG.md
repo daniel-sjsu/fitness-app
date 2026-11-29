@@ -19,3 +19,8 @@ The project follows Semantic Versioning.
 - Minimal Fitness App application interface.
 - Initial feature-oriented project organization.
 - Developer setup instructions and available npm commands.
+- Vitest unit and integration testing infrastructure.
+- React Testing Library component testing infrastructure.
+- Playwright end-to-end testing across Chromium, Firefox, and WebKit.
+- Initial application component and browser smoke tests.
+- Developer testing commands and risk-based testing guidelines.
