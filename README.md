@@ -1,4 +1,3 @@
-
 # Fitness App
 
 A local-first, mobile-first progressive web application (PWA)
@@ -33,24 +32,24 @@ maintainability, and incremental development.
 
 ## Planned Technology Stack
 
-| Category | Technology |
-| --- | --- |
-| Language | TypeScript |
-| UI | React |
-| Styling | CSS |
-| Build tooling | Vite |
-| Local database | IndexedDB / Dexie |
-| Routing | React Router |
-| Validation | Zod |
-| Charts | Recharts |
-| Icons | Lucide |
-| PWA | Vite PWA Plugin / Workbox |
-| Unit testing | Vitest |
-| Component testing | React Testing Library |
-| End-to-end testing | Playwright |
-| Code quality | ESLint / Prettier |
-| CI/CD | GitHub Actions |
-| Hosting | GitHub Pages |
+| Category           | Technology                |
+| ------------------ | ------------------------- |
+| Language           | TypeScript                |
+| UI                 | React                     |
+| Styling            | CSS                       |
+| Build tooling      | Vite                      |
+| Local database     | IndexedDB / Dexie         |
+| Routing            | React Router              |
+| Validation         | Zod                       |
+| Charts             | Recharts                  |
+| Icons              | Lucide                    |
+| PWA                | Vite PWA Plugin / Workbox |
+| Unit testing       | Vitest                    |
+| Component testing  | React Testing Library     |
+| End-to-end testing | Playwright                |
+| Code quality       | ESLint / Prettier         |
+| CI/CD              | GitHub Actions            |
+| Hosting            | GitHub Pages              |
 
 ## Project Documentation
 
