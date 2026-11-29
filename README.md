@@ -61,21 +61,119 @@ maintainability, and incremental development.
 
 ## Development Environment
 
-- Node.js 24.22.3
-- npm 11.19.1
+### Requirements
+
+- Node.js 24.x (recommended: 24.22.3)
+- npm 11.x (recommended: 11.19.1)
 - Git
 - Visual Studio Code (recommended)
 
-The project's Node.js version is specified in `.nvmrc`.
+The project's development Node.js version is specified in `.nvmrc`. Supported Node.js and npm versions are declared in `package.json`.
+
+### Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/daniel-sjsu/fitness-app.git
+cd fitness-app
+```
+
+If using NVM, select the project's Node.js version:
+
+```bash
+nvm use
+```
+
+Install dependencies:
+
+```bash
+npm ci
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+### Available Commands
+
+| Command                | Description                                           |
+| ---------------------- | ----------------------------------------------------- |
+| `npm ci`               | Install dependencies from the lockfile                |
+| `npm run dev`          | Start the development server                          |
+| `npm run build`        | Validate TypeScript and generate the production build |
+| `npm run preview`      | Serve the production build locally                    |
+| `npm run lint`         | Run ESLint validation                                 |
+| `npm run typecheck`    | Run TypeScript validation                             |
+| `npm run format`       | Automatically format project files                    |
+| `npm run format:check` | Check formatting without modifying files              |
+
+### Code Quality
+
+The project uses strict TypeScript, ESLint, and Prettier.
+
+Before submitting changes, run:
+
+```bash
+npm run format:check
+npm run lint
+npm run build
+```
+
+VS Code workspace settings and recommended extensions are included in the repository. LF line endings are enforced through Git attributes and Prettier.
+
+## Project Organization
+
+The application follows a hybrid feature-oriented architecture.
+
+| Path                  | Responsibility                                     |
+| --------------------- | -------------------------------------------------- |
+| `src/main.tsx`        | Application entry point                            |
+| `src/app/`            | Root application component, routing, and providers |
+| `src/features/`       | Feature-specific application code                  |
+| `src/infrastructure/` | Database, persistence, and external integrations   |
+| `src/shared/`         | Shared components, types, and utilities            |
+| `src/index.css`       | Global styles                                      |
+| `public/`             | Static application assets                          |
+| `tests/`              | Integration and end-to-end tests                   |
+| `docs/`               | Engineering documentation                          |
+| `.vscode/`            | Shared editor configuration                        |
+
+Directories are introduced incrementally as their responsibilities are implemented. The table describes the intended project organization, not necessarily the current filesystem structure.
+
+See [System Architecture](docs/ARCHITECTURE.md) for additional architectural details.
 
 ## Project Status
 
 Currently in project initialization (R0).
 
-Requirements engineering, system architecture, data modeling,
-and UI/UX design have been completed.
+Completed:
 
-Application implementation has not yet begun.
+- Requirements engineering
+- System architecture
+- Data model design
+- UI/UX design
+- Development environment setup
+- Git and GitHub initialization
+- React, TypeScript, and Vite initialization
+- Code quality and project configuration
+
+In progress:
+
+- Project organization and documentation
+
+Upcoming:
+
+- Automated testing infrastructure
+- CI/CD and GitHub Pages deployment
+- PWA and device verification
+- R0 foundation review
+
+Application feature implementation will begin after the R0 foundation is complete.
 
 ## Development Approach
 
