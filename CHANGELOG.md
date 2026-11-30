@@ -36,3 +36,6 @@ The project follows Semantic Versioning.
 - Service worker registration and lifecycle callbacks.
 - Application resource precaching and offline shell support.
 - Documentation of known build-time dependency vulnerabilities.
+- Physical iPhone installation and standalone display verification.
+- Physical iPhone offline cold launch verification.
+- PWA installation instructions and documented limitations.
