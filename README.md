@@ -115,6 +115,29 @@ Open the local URL displayed in the terminal.
 | `npm run test:watch`   | Run tests in watch mode                               |
 | `npm run test:e2e`     | Build and run end-to-end browser tests                |
 | `npm run test:e2e:ui`  | Open the interactive Playwright test interface        |
+| `npm run check`        | Run consolidated code quality checks and tests        |
+
+## Continuous Integration and Deployment
+
+Production: https://daniel-sjsu.github.io/fitness-app/
+
+GitHub Actions automatically verifies pull requests and changes to
+the main branch.
+
+Verification includes:
+
+- Prettier formatting checks.
+- ESLint validation.
+- TypeScript validation.
+- Unit and component tests.
+- Production builds.
+- Cross-browser end-to-end tests.
+
+Successful verification of changes to main triggers deployment
+to GitHub Pages.
+
+The main branch is protected and requires passing CI checks
+before merging pull requests.
 
 ### Testing Strategy
 
