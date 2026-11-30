@@ -249,3 +249,32 @@ Application feature implementation will begin after the R0 foundation is complet
 - GitHub Flow
 - Conventional Commits
 - Documentation-driven development
+
+## Progressive Web App
+
+Fitness App supports installation on compatible devices and
+offline loading after initial application resource caching.
+
+### iPhone Installation
+
+1. Open the production website in Safari.
+2. Select Share.
+3. Select Add to Home Screen.
+4. Enable Open as Web App if available.
+5. Launch Fitness App from the home screen.
+
+### Verified Capabilities
+
+- Service worker registration and activation.
+- Application resource precaching.
+- Desktop offline application loading.
+- Physical iPhone installation.
+- Standalone application display on iPhone.
+- Physical iPhone offline cold launch.
+
+### Current Limitations
+
+- Offline support currently covers the application shell.
+- Persistent workout data storage is not yet implemented.
+- Application update notifications are console-based.
+- Workout-aware update protection is pending implementation.
