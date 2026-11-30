@@ -24,3 +24,9 @@ The project follows Semantic Versioning.
 - Playwright end-to-end testing across Chromium, Firefox, and WebKit.
 - Initial application component and browser smoke tests.
 - Developer testing commands and risk-based testing guidelines.
+- Consolidated development quality-check command.
+- GitHub Actions continuous integration workflow.
+- Automated GitHub Pages deployment following successful CI.
+- Main branch protection and required quality checks.
+- Production hosting over HTTPS.
+- CI/CD and deployment documentation.
