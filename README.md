@@ -215,31 +215,26 @@ See [System Architecture](docs/ARCHITECTURE.md) for additional architectural det
 
 ## Project Status
 
-Currently in project initialization (R0).
+Current release: v0.1.0 — R0 Engineering Foundation
 
-Completed:
+### Completed
 
-- Requirements engineering
-- System architecture
-- Data model design
-- UI/UX design
-- Development environment setup
-- Git and GitHub initialization
-- React, TypeScript, and Vite initialization
-- Code quality and project configuration
+- Phase 01 — Requirements Engineering
+- Phase 02 — Architecture Design
+- Phase 03 — Data Model Design
+- Phase 04 — UI/UX Design
+- Phase 05 — Project Initialization
 
-In progress:
+### Upcoming
 
-- Project organization and documentation
+- R1 — Minimum Viable Product implementation
 
-Upcoming:
+The engineering foundation is established, including development
+tooling, automated testing, continuous integration, continuous
+deployment, PWA installation, and offline application shell support.
 
-- Automated testing infrastructure
-- CI/CD and GitHub Pages deployment
-- PWA and device verification
-- R0 foundation review
-
-Application feature implementation will begin after the R0 foundation is complete.
+Fitness tracking functionality and persistent data storage
+are pending implementation.
 
 ## Development Approach
 
