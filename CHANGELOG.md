@@ -6,6 +6,10 @@ The project follows Semantic Versioning.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-11-29
+
+R0 — Engineering Foundation
+
 ### Added
 
 - Approved software requirements, architecture, data model, and UI/UX documentation.
