@@ -30,3 +30,9 @@ The project follows Semantic Versioning.
 - Main branch protection and required quality checks.
 - Production hosting over HTTPS.
 - CI/CD and deployment documentation.
+- Progressive Web App configuration using vite-plugin-pwa and Workbox.
+- Web app manifest with standalone display support.
+- Application icons, including maskable and Apple touch icons.
+- Service worker registration and lifecycle callbacks.
+- Application resource precaching and offline shell support.
+- Documentation of known build-time dependency vulnerabilities.

@@ -139,6 +139,28 @@ to GitHub Pages.
 The main branch is protected and requires passing CI checks
 before merging pull requests.
 
+## Known Dependency Issues
+
+As of 2026-11-29, npm audit reports four moderate vulnerabilities
+associated with the PWA build tooling.
+
+Affected dependency chain:
+
+vite-plugin-pwa → workbox-build → glob → minimatch
+
+Security advisories:
+
+- GHSA-3g3m-2fjr-6pw4
+- GHSA-g3hv-75wg-m249
+
+The production dependency audit reports zero known vulnerabilities.
+
+Remediation is deferred pending compatible upstream fixes.
+Forced dependency downgrades and overrides are avoided to preserve
+compatibility with the current build tooling.
+
+Reassess during dependency maintenance and before the R1 release.
+
 ### Testing Strategy
 
 The project follows a pragmatic, risk-based testing strategy.
